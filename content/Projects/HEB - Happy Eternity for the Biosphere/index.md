@@ -1,10 +1,10 @@
-# HEB - Happy Eternity for the Biosphere
+<blockquote>Основания для оптимизма малы, но основания для капитуляции отсутствуют. /chatgpt/</blockquote>
 
 ![HEB poster 1 - A Harmonious Eco-Tech Future (English only)](<./HEB poster 1 - A Harmonious Eco-Tech Future (English only).png>)
 
 ![HEB poster 2 - A Vision for Utopia (English+Russian Mix)](<./HEB poster 2 - A Vision for Utopia (English+Russian Mix).png>)
 
-Original ChatGPT thread id: `6b2cba12-98d8-83ed-9d43-fb2a44169d6d`
+Original ChatGPT thread ids: 6b2cba12-98d8-83ed-9d43-fb2a44169d6d + 6b2ce663-f228-83eb-85ef-f734aed37a4f
 
 ## User
 
@@ -1165,8 +1165,7 @@ HEB не обязательно должен начинать с конкуре�
 
 - Planetary Health Check 2026: A Scientific Assessment of the State of the Planet  - Summary — <https://publications.pik-potsdam.de/pubman/faces/ViewItemFullPage.jsp?itemId=item_34947_3&utm_source=chatgpt.com>
 - Emissions Gap Report 2026 | UNEP - UN Environment Programme — <https://www.unep.org/en/publications/report/emissions-gap-report-2026?utm_source=chatgpt.com>
-- # 1. Progress despite headwinds — <https://reports.weforum.org/docs/WEF_Chief_Sustainability_Officers_Outlook_September_2026.pdf?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com#page=6>
-- # 1. Progress despite headwinds — <https://reports.weforum.org/docs/WEF_Chief_Sustainability_Officers_Outlook_September_2026.pdf?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text#page=6>
+- Progress despite headwinds — <https://reports.weforum.org/docs/WEF_Chief_Sustainability_Officers_Outlook_September_2026.pdf?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com#page=6>
 - Chief Sustainability Officers Say Commercial Momentum Will Drive Climate Progress – Despite Significant Geopolitical Uncertainty | World Economic Forum — <https://www.weforum.org/media/chief-sustainability-officers-say-commercial-momentum-will-drive-climate-progress-despite-significant-geopolitical-uncertainty>
 - Planetary Health Check 2026: A Scientific Assessment of the State of the Planet — <https://observatorio2030.com/sites/default/files/2026-10/Planetary%20Health%20Check%202026.pdf#page=9>
 - Planetary boundaries - Stockholm Resilience Centre — <https://www.stockholmresilience.org/research/planetary-boundaries.html?trk=article-ssr-frontend-pulse_little-text-block>
@@ -1176,5 +1175,5 @@ HEB не обязательно должен начинать с конкуре�
 - Full Report: Protected areas in a changing environment | OECD — <https://www.oecd.org/en/publications/protected-areas-in-a-changing-environment_4e0ffeb7-en/full-report.html>
 - Planetary Health Check 2026: A Scientific Assessment of the State of the Planet  - Summary — <https://publications.pik-potsdam.de/pubman/faces/ViewItemFullPage.jsp?itemId=item_34947_3>
 - Emissions Gap Report 2026 | UNEP - UN Environment Programme — <https://www.unep.org/en/publications/report/emissions-gap-report-2026>
-- # Safeguarding Earth’s key biodiversity areas remains incomplete and uneven — <https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf?googsrc=ai-uk#page=41>
+- Safeguarding Earth’s key biodiversity areas remains incomplete and uneven — <https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf?googsrc=ai-uk#page=41>
 

@@ -1,8 +1,24 @@
 ---
-title: E.G.Philippov's Macropoiesis website (devlog & knowledge vault)
+title: E.G.Philippov's Macropoiesis website (devlog & knowledge vault & slop-o-threads)
 ---
 
-Deprecated?: "А здесь будем постепенно ваять нетленку."
+<blockquote>"А здесь будем постепенно ваять нетленку."</blockquote>
+
+## Projects
+- [HEB - Happy Eternity for the Biosphere](<Projects/HEB - Happy Eternity for the Biosphere>) &mdash; Part of Tamarisk Project;
+- [Tamarisk](Projects/Tamarisk) &mdash; Infinite time scale biosurvival (macro level);
+- [[ProgressAction]] &mdash; XXI-century time scale biosurvival (mesa level);
+- [BOS (BiosphereOS)](Projects/biosphereos) &mdash; Part of Tamarisk Project &mdash; Planetary-scale &amp; Universe-scale Biosphere observability;
+- [PBS (PostBostromStack)](Projects/postbostromstack) &mdash; Part of Tamarisk Project &mdash; Engineering approaches to prevention of existential risks described by Nick Bostrom;
+- [[GoodWorlds]] &mdash; on kind civilization;
+- [SHRDLU II](Projects/ShrdluII) &mdash; SHRDLU II — a 2026+ modern symbolic substrate for AI agents. From blocks world to modern world models;
+- [AdequacyWayEngine](Projects/AdequacyWayEngine) &mdash; AdequacyWayEngine: a paradigm for a new era of software development &amp; maintenance;
+- [DevLog](DevLog) &mdash; Developer's notes blogowiki;
+- <a href=About.md>About</a>
+- <a href=Feedback.md>Feedback link</a>.
+```
+
+<hr>
 
 <ul>
 <li> <a href=About.md>About</a>
@@ -27,17 +43,6 @@ Deprecated?: "А здесь будем постепенно ваять нетл�
 <li> Archive
 <li> <a href=Feedback.md>Feedback link</a>
 </ul>
-
-## Projects
-- [DevLog](DevLog) &mdash; Developer's notes blogowiki
-- [Tamarisk](Projects/Tamarisk) &mdash; Infinite time scale biosurvival (macro level): "...Открылся вулкан в Заельцовском районе. Что вы смеётесь! Надо спасаться!" /КБрД НГУ/
-- [[ProgressAction]] &mdash; XXI-century time scale biosurvival (mesa level)
-- [BOS (BiosphereOS)](Projects/biosphereos) &mdash; Part of Tamarisk Project &mdash; Planetary-scale &amp; Universe-scale Biosphere observability
-- [PBS (PostBostromStack)](Projects/postbostromstack) &mdash; Part of Tamarisk Project &mdash; Engineering approaches to prevention of existential risks described by Nick Bostrom
-- [[GoodWorlds]] &mdash; on kind civilization
-- [SHRDLU II](Projects/ShrdluII) &mdash; SHRDLU II — a 2026+ modern symbolic substrate for AI agents. From blocks world to modern world models.
-- [AdequacyWayEngine](Projects/AdequacyWayEngine) &mdash; AdequacyWayEngine: a paradigm for a new era of software development &amp; maintenance.
-```
 
 knowledge/
 
