@@ -1,4 +1,8 @@
-# Защита философии
+# HEB - Happy Eternity for the Biosphere
+
+![HEB poster 1 - A Harmonious Eco-Tech Future (English only)](<./HEB poster 1 - A Harmonious Eco-Tech Future (English only).png>)
+
+![HEB poster 2 - A Vision for Utopia (English+Russian Mix)](<./HEB poster 2 - A Vision for Utopia (English+Russian Mix).png>)
 
 Original ChatGPT thread id: `6b2cba12-98d8-83ed-9d43-fb2a44169d6d`
 
